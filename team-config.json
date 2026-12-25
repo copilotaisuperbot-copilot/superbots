@@ -1,0 +1,14 @@
+{
+  "team": "superbots",
+  "instabox_machine": "sleepy-galaxy-5523",
+  "location": "CentralIndia",
+  "members": [
+    {"alias": "meta", "account": "metaagentaisuperbot-meta", "codespace": "redesigned-guacamole-r75rg7qvq6p5fp7v4", "machine": "4c/16GB"},
+    {"alias": "manager", "account": "manageraisuperbot-man", "codespace": "bug-free-space-goggles-vpjgvpjwx6r7fwq4r", "machine": "4c/16GB"},
+    {"alias": "fin", "account": "financialaisuperbot-fin", "codespace": "expert-space-dollop-96gq964jv9wwfxqgp", "machine": "2c/8GB"},
+    {"alias": "dev", "account": "developeraisuperbot-dev", "codespace": "vigilant-couscous-g56jrrgx6wqh9qr5", "machine": "2c/8GB"},
+    {"alias": "design", "account": "designeraisuperbot-design", "codespace": "glowing-space-waffle-5v74qgv95gr5f755w", "machine": "2c/8GB"},
+    {"alias": "hardware", "account": "engineeraisuperbot-hardware", "codespace": "effective-space-system-6vxrgv5wgxrwfrq4r", "machine": "4c/16GB"},
+    {"alias": "copilot", "account": "copilotaisuperbot-copilot", "codespace": "fictional-space-computing-6vxrgvv4vq64hrgx7", "machine": "4c/16GB"}
+  ]
+}

@@ -1,0 +1,26 @@
+#!/bin/bash
+# Superbots Team Status Script
+# Run on any codespace to check the team
+
+echo "========================================"
+echo "  Superbots Team - Codespace Status"
+echo "========================================"
+echo "Account:  $(gh auth status 2>/dev/null | grep 'Logged in' | head -1 | sed 's/.*account //' | sed 's/ (.*)//')"
+echo "Codespace: $(hostname)"
+echo "Date:     $(date)"
+echo "User:     $(whoami)"
+echo "Workdir:  $(pwd)"
+echo ""
+echo "Git repo: $(git remote get-url origin 2>/dev/null || echo 'none')"
+echo "Branch:   $(git branch --show-current 2>/dev/null || echo 'none')"
+echo ""
+echo "========================================"
+echo "  Team Member Aliases:"
+echo "  meta    - metaagentaisuperbot-meta"
+echo "  manager - manageraisuperbot-man"
+echo "  fin     - financialaisuperbot-fin"
+echo "  dev     - developeraisuperbot-dev"
+echo "  design  - designeraisuperbot-design"
+echo "  hardware - engineeraisuperbot-hardware"
+echo "  copilot - copilotaisuperbot-copilot"
+echo "========================================"
